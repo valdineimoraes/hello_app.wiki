@@ -58,4 +58,20 @@ end`
 `> heroku logs`
 
 ### Use the command identified in the previous exercise to inspect the activity on your application. What was the most recent event? (This command is often useful when debugging production apps.)
-
+`> heroku logs
+ ›   Warning: heroku update available from 7.7.4 to 7.12.3
+2018-08-28T19:08:46.920133+00:00 app[api]: Release v2 created by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:08:46.145479+00:00 app[api]: Initial release by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:08:46.920133+00:00 app[api]: Enable Logplex by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:08:46.145479+00:00 app[api]: Release v1 created by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:09:15.000000+00:00 app[api]: Build started by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:12.772584+00:00 app[api]: Release v3 created by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:12.772584+00:00 app[api]: Set LANG, RACK_ENV, RAILS_ENV, RAILS_LOG_TO_STDOUT, RAILS_SERVE_STATIC_FILES, SECRET_KEY_BASE config vars by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:14.701774+00:00 app[api]: Attach DATABASE (@ref:postgresql-animated-88431) by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:14.701774+00:00 app[api]: Release v4 created by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:20.618072+00:00 heroku[web.1]: Starting process with command `bin/rails server -p 25644 -e production`
+2018-08-28T19:10:15.117966+00:00 app[api]: Deploy 0b94c65b by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:15.117966+00:00 app[api]: Release v5 created by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:15.143050+00:00 app[api]: Scaled to console@0:Free rake@0:Free web@1:Free worker@0:Free by user valdineimoraes@alunos.utfpr.edu.br
+2018-08-28T19:10:19.000000+00:00 app[api]: Build succeeded
+2018-08-28T19:10:30.071046+00:00 heroku[web.1]: State changed from starting to up`
